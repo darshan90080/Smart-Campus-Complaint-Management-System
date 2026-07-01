@@ -1,0 +1,10 @@
+uploads/*
+!uploads/.gitkeep
+
+*.log
+
+config/db_local.php
+
+vendor/
+
+node_modules/
