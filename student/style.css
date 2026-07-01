@@ -1,0 +1,109 @@
+/* 🌌 BACKGROUND */
+body {
+    background: #020617;
+    color: #e2e8f0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🧭 NAVBAR */
+.navbar {
+    background: #020617;
+    border-bottom: 2px solid #0ea5e9;
+}
+
+/* 🔥 ANIMATED BORDER CARD */
+.card {
+    position: relative;
+    background: #020617;
+    border-radius: 15px;
+    padding: 20px;
+    z-index: 1;
+}
+
+/* GLOW BORDER EFFECT */
+.card::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 15px;
+    background: linear-gradient(270deg, #0ea5e9, #22c55e, #facc15, #ef4444, #0ea5e9);
+    background-size: 400% 400%;
+    z-index: -1;
+    animation: glowMove 6s linear infinite;
+}
+
+/* INNER DARK LAYER */
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    background: #020617;
+    border-radius: 15px;
+    z-index: -1;
+}
+
+/* ANIMATION */
+@keyframes glowMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 🔘 BUTTON GLOW */
+.btn {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-success {
+    background: #22c55e;
+    box-shadow: 0 0 10px #22c55e;
+}
+
+.btn-warning {
+    background: #facc15;
+    box-shadow: 0 0 10px #facc15;
+}
+
+.btn-danger {
+    background: #ef4444;
+    box-shadow: 0 0 10px #ef4444;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px white;
+}
+
+/* 📊 TABLE */
+.table {
+    color: white;
+}
+
+.table th {
+    background: #0ea5e9;
+    color: black;
+}
+
+.table td {
+    border-color: #0ea5e9;
+}
+
+/* 🟢 BADGES */
+.badge {
+    padding: 8px;
+    box-shadow: 0 0 10px white;
+}
+
+/* 🧾 TITLE GLOW */
+h3 {
+    color: #0ea5e9;
+    text-shadow: 0 0 10px #0ea5e9, 0 0 20px #0ea5e9;
+}
+
+/* 🔴 MODAL */
+.modal-content {
+    background: #020617;
+    border: 1px solid #0ea5e9;
+    box-shadow: 0 0 20px #0ea5e9;
+}
